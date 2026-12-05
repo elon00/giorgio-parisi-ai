@@ -1,12 +1,6 @@
+-- Grounded in giorgio-parisi-ai (sources/launchpad_token.move, src/main.rs, scripts/rea_inspector.py, scripts/rsi_engine.py, symbol=PARISI)
 namespace LeanVerify
-
-structure Wallet where
-  balance : Nat
-  deriving Repr, DecidableEq
-
-structure ProtocolState where
-  totalSupply : Nat
-  vaultBalance : Nat
-  deriving Repr, DecidableEq
-
+def giorgio_parisi_aiInitialPrice : Nat := 100000
+def giorgio_parisi_aiSlope : Nat := 10
+def giorgio_parisi_aiDecimals : Nat := 9
 end LeanVerify
